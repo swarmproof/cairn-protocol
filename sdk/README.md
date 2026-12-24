@@ -2,6 +2,8 @@
 
 Python SDK for the CAIRN Protocol — Agent Failure and Recovery with checkpoint-based escrow settlement.
 
+Explore [SwarmProof](https://swarm-proof.com/) and its agent engineering work.
+
 ## Installation
 
 ```bash
