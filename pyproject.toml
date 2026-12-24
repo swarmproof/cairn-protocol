@@ -48,7 +48,7 @@ dev = [
 cairn = "cli.main:main"
 
 [project.urls]
-Homepage = "https://github.com/cairn-protocol/cairn"
+Homepage = "https://swarm-proof.com/"
 Documentation = "https://docs.cairnprotocol.com"
 Repository = "https://github.com/cairn-protocol/cairn"
 Issues = "https://github.com/cairn-protocol/cairn/issues"

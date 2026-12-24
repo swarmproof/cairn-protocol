@@ -584,7 +584,7 @@ An arXiv preprint will be linked here after submission acceptance.
 ## Author
 
 <p>
-Built by <strong>Maroua Boudoukha</strong> · ML/AI Engineer · Web3 Builder
+Built by <strong>Maroua Boudoukha</strong> · ML/AI Engineer · Web3 Builder · <a href="https://swarm-proof.com/">Swarm Proof</a>
 </p>
 
 <p>
