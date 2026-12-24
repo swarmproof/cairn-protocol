@@ -37,8 +37,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/MarouaBoud/cairn-protocol"
-Documentation = "https://github.com/MarouaBoud/cairn-protocol#readme"
+Homepage = "https://swarm-proof.com/"
+Documentation = "https://github.com/swarmproof/cairn-protocol/tree/main/sdk#readme"
+Repository = "https://github.com/swarmproof/cairn-protocol"
+Issues = "https://github.com/swarmproof/cairn-protocol/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["sdk"]
