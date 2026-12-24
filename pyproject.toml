@@ -50,8 +50,8 @@ cairn = "cli.main:main"
 [project.urls]
 Homepage = "https://swarm-proof.com/"
 Documentation = "https://docs.cairnprotocol.com"
-Repository = "https://github.com/cairn-protocol/cairn"
-Issues = "https://github.com/cairn-protocol/cairn/issues"
+Repository = "https://github.com/swarmproof/cairn-protocol"
+Issues = "https://github.com/swarmproof/cairn-protocol/issues"
 
 [tool.setuptools.packages.find]
 include = ["sdk*", "cli*"]
